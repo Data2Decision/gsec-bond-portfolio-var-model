@@ -33,5 +33,3 @@ A dynamic, formula-only **Treasury & Market Risk Excel model** (`Treasury_Market
 ## Disclaimer
 The bonds, coupons, maturities, prices, and yields are real market data; the portfolio holdings are hypothetical for educational and quantitative risk-modeling purposes only. Not investment advice.
 ```[cite: 7, 8, 9, 10, 11, 12]
-
-Once you upload the `.xlsx` and `.pdf`, this repo is completely done! Let me know when you're ready to move on to the **Multi-Asset Portfolio** project.
